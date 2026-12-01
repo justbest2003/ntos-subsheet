@@ -6,47 +6,47 @@
     <title>สรุปรายชื่อหน่วยแทน</title>
     <style>
       :root {
-        --bg: #fff5f8;
-        --bg2: #fce9f0;
+        --bg: #f3fbf6;
+        --bg2: #e4f6ec;
         --card: #ffffff;
-        --soft: #fff0f5;
-        --soft2: #fde5ee;
-        --tx: #3b2832;
-        --mut: #876b79;
-        --bd: #f3d2de;
-        --bd2: #eab7ca;
-        --ac: #e06c97;
-        --acx: #c9527f;
-        --ac-dark: #8a3154;
-        --shadow: 0 10px 30px rgba(214, 93, 138, 0.09);
+        --soft: #effaf3;
+        --soft2: #dff4e7;
+        --tx: #1e242b;
+        --mut: #4f5966;
+        --bd: #cde9d8;
+        --bd2: #a8d9bc;
+        --ac: #5cb887;
+        --acx: #47a372;
+        --ac-dark: #111827;
+        --shadow: 0 10px 30px rgba(79, 174, 124, 0.1);
         --warn: #fff5df;
         --warn-bd: #f3d79b;
-        --warnt: #825c0b;
+        --warnt: #6b4c08;
         --err: #ffe8ed;
         --err-bd: #f5b8c6;
         --errt: #9e223d;
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --bg: #1a1216;
-          --bg2: #24181e;
-          --card: #261b21;
-          --soft: #312129;
-          --soft2: #3d2833;
-          --tx: #f7e9ef;
-          --mut: #b999a8;
-          --bd: #472f3b;
-          --bd2: #664253;
-          --ac: #ee86ad;
-          --acx: #f5a0c0;
-          --ac-dark: #ffd6e6;
+          --bg: #121916;
+          --bg2: #18231e;
+          --card: #1d2823;
+          --soft: #24332c;
+          --soft2: #2d4037;
+          --tx: #f3f4f6;
+          --mut: #b8c1cc;
+          --bd: #344a40;
+          --bd2: #486658;
+          --ac: #7ad3a5;
+          --acx: #92e0b8;
+          --ac-dark: #ffffff;
           --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
           --warn: #382d18;
           --warn-bd: #5e4b24;
-          --warnt: #f5d88a;
+          --warnt: #fde68a;
           --err: #421d26;
           --err-bd: #703141;
-          --errt: #ffb8c8;
+          --errt: #fecdd3;
         }
       }
       * {
@@ -56,8 +56,16 @@
         margin: 0;
         min-height: 100vh;
         background:
-          radial-gradient(circle at 12% 8%, rgba(255, 188, 214, 0.32), transparent 36%),
-          radial-gradient(circle at 88% 12%, rgba(255, 206, 224, 0.35), transparent 40%),
+          radial-gradient(
+            circle at 12% 8%,
+            rgba(162, 230, 193, 0.34),
+            transparent 36%
+          ),
+          radial-gradient(
+            circle at 88% 12%,
+            rgba(186, 238, 210, 0.36),
+            transparent 40%
+          ),
           linear-gradient(165deg, var(--bg) 0%, var(--bg2) 100%);
         color: var(--tx);
         font-family: "Noto Sans Thai", "Sarabun", Tahoma, sans-serif;
@@ -80,12 +88,12 @@
         width: 52px;
         height: 52px;
         border-radius: 16px;
-        background: linear-gradient(135deg, #f79ebe, #df6793);
-        color: #fff;
+        background: linear-gradient(135deg, #a7e4c3, #82d4a8);
+        color: #111827;
         display: flex;
         align-items: center;
         justify-content: center;
-        box-shadow: 0 8px 18px rgba(224, 108, 151, 0.28);
+        box-shadow: 0 8px 18px rgba(79, 174, 124, 0.22);
       }
       .hero-text {
         flex: 1;
@@ -110,7 +118,7 @@
         gap: 5px;
         font-size: 12px;
         font-weight: 700;
-        color: var(--acx);
+        color: var(--tx);
         background: var(--soft2);
         border: 1px solid var(--bd);
         padding: 3px 10px;
@@ -136,13 +144,17 @@
         text-align: center;
         cursor: pointer;
         background: linear-gradient(180deg, var(--card) 0%, var(--soft) 100%);
-        transition: border-color 0.18s, background 0.18s, transform 0.18s, box-shadow 0.18s;
+        transition:
+          border-color 0.18s,
+          background 0.18s,
+          transform 0.18s,
+          box-shadow 0.18s;
       }
       #drop.over,
       #drop:hover {
         border-color: var(--ac);
         background: var(--soft2);
-        box-shadow: 0 6px 20px rgba(224, 108, 151, 0.14);
+        box-shadow: 0 6px 20px rgba(79, 174, 124, 0.16);
         transform: translateY(-1px);
       }
       .drop-icon {
@@ -188,9 +200,9 @@
       }
       button {
         font: inherit;
-        background: linear-gradient(135deg, #ec7ea7 0%, #d85a89 100%);
-        color: #fff;
-        border: 0;
+        background: linear-gradient(135deg, #a3e2c0 0%, #83d5a9 100%);
+        color: #111827;
+        border: 1px solid #6ec897;
         border-radius: 12px;
         padding: 10px 20px;
         cursor: pointer;
@@ -198,13 +210,16 @@
         display: inline-flex;
         align-items: center;
         gap: 8px;
-        box-shadow: 0 6px 16px rgba(216, 90, 137, 0.28);
-        transition: filter 0.15s, transform 0.15s, box-shadow 0.15s;
+        box-shadow: 0 6px 16px rgba(79, 174, 124, 0.22);
+        transition:
+          filter 0.15s,
+          transform 0.15s,
+          box-shadow 0.15s;
       }
       button:hover {
-        filter: brightness(1.04);
+        filter: brightness(0.97);
         transform: translateY(-1px);
-        box-shadow: 0 8px 20px rgba(216, 90, 137, 0.34);
+        box-shadow: 0 8px 20px rgba(79, 174, 124, 0.28);
       }
       button:active {
         transform: translateY(0);
@@ -241,7 +256,10 @@
         background: var(--card);
         font-size: 14px;
         cursor: pointer;
-        transition: border-color 0.15s, background 0.15s, color 0.15s;
+        transition:
+          border-color 0.15s,
+          background 0.15s,
+          color 0.15s;
       }
       .pill:hover {
         border-color: var(--ac);
@@ -371,11 +389,13 @@
         color: var(--tx);
         text-align: center;
         outline: none;
-        transition: border-color 0.15s, box-shadow 0.15s;
+        transition:
+          border-color 0.15s,
+          box-shadow 0.15s;
       }
       input[type="text"]:focus {
         border-color: var(--ac);
-        box-shadow: 0 0 0 3px rgba(224, 108, 151, 0.18);
+        box-shadow: 0 0 0 3px rgba(79, 174, 124, 0.2);
       }
       .hide {
         display: none;
@@ -403,26 +423,48 @@
     <main>
       <header class="hero">
         <div class="hero-icon" aria-hidden="true">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-            <polyline points="14 2 14 8 20 8"/>
-            <line x1="8" y1="13" x2="16" y2="13"/>
-            <line x1="8" y1="17" x2="13" y2="17"/>
+          <svg
+            width="26"
+            height="26"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+            />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="8" y1="13" x2="16" y2="13" />
+            <line x1="8" y1="17" x2="13" y2="17" />
           </svg>
         </div>
         <div class="hero-text">
           <div class="title-row">
             <h1>สรุปรายชื่อหน่วยแทน</h1>
             <span class="badge">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              <svg
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
               </svg>
               ประมวลผลในเครื่อง 100%
             </span>
           </div>
           <p class="sub">
-            อัปโหลดไฟล์ Excel หรือ CSV ระบบจะรวมข้อมูลและแปลงเป็นตารางสรุปรวมวันที่พร้อมดาวน์โหลดเป็นไฟล์ Excel ทันที
+            อัปโหลดไฟล์ Excel หรือ CSV
+            ระบบจะรวมข้อมูลและแปลงเป็นตารางสรุปรวมวันที่พร้อมดาวน์โหลดเป็นไฟล์
+            Excel ทันที
           </p>
         </div>
       </header>
@@ -430,10 +472,19 @@
       <div class="card">
         <div id="drop">
           <div class="drop-icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-              <polyline points="17 8 12 3 7 8"/>
-              <line x1="12" y1="3" x2="12" y2="15"/>
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="17 8 12 3 7 8" />
+              <line x1="12" y1="3" x2="12" y2="15" />
             </svg>
           </div>
           <b>ลากไฟล์ .xlsx หรือ .csv มาวางที่นี่ หรือคลิกเพื่อเลือกไฟล์</b>
@@ -466,10 +517,19 @@
             >
             <span style="flex: 1"></span>
             <button id="dl">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                <polyline points="7 10 12 15 17 10"/>
-                <line x1="12" y1="15" x2="12" y2="3"/>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
               </svg>
               ดาวน์โหลด Excel
             </button>
